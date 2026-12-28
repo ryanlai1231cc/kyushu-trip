@@ -81,12 +81,12 @@ const activeItineraryData = {
         ]
     },
     4: {
-        mode: "charter", title: "高千穗峽划船・阿蘇・大觀峰 ➤ 由布院", route: "熊本飯店 ➤ 高千穗峽 ➤ 阿蘇／草千里 ➤ 大觀峰 ➤ 由布院",
-        mileage: "約 9～10 小時包車", time: "純移動約 5 小時；完整行程約 9～10 小時", toll: "包車費、高速／停車費與划船費依報價",
+        mode: "charter", title: "高千穗峽划船・阿蘇草千里 ➤ 由布院", route: "熊本飯店 ➤ 高千穗峽 ➤ 阿蘇火山／草千里 ➤ 由布院",
+        mileage: "海獅（Hiace）包車 8 小時（06:30～14:30）", time: "純移動約 5 小時 15 分；全程 8 小時", toll: "包車費（超時每 1 小時 ¥5,000）、高速／停車費與划船費依報價",
         image: "images/day4.png", imageAlt: "阿蘇草千里與火山景觀",
-        tip: "高千穗峽划船需在 <strong>2027/1/16（六）09:00 日本時間（台灣 08:00）</strong>準時上網搶訂：<a href='https://eipro.jp/takachiho1/eventCalendars/index' target='_blank' rel='noopener'>高千穗峽划船預約網站 🔗</a>。包車需事先確認約 9～10 小時服務、清晨山路及雪胎；06:30 出發時天色未亮。大觀峰之後直接經やまなみハイウェイ前往由布院，傍晚前即可入住；若積雪、結冰或道路管制，可縮短大觀峰停留。",
+        tip: "高千穗峽划船需在 <strong>2027/1/16（六）09:00 日本時間（台灣 08:00）</strong>準時上網搶訂：<a href='https://eipro.jp/takachiho1/eventCalendars/index' target='_blank' rel='noopener'>高千穗峽划船預約網站 🔗</a>。包車方案為 8 小時，06:30～14:30 剛好排滿；每站請準時上車，<strong>超時每 1 小時加收 ¥5,000，累計計算</strong>。車輛已配雪胎，但清晨山路天色未亮且可能結冰，仍需預留時間。大觀峰不在方案內，順路停留約需多 40～50 分鐘，想加要預算約 ¥5,000 超時費；若積雪、結冰或道路管制，優先縮短草千里停留。",
         meals: { breakfast: "前一晚（1/29）先在便利商店買好，車上吃（飯店早餐 06:30 才開始）", lunch: "阿蘇赤牛料理", dinner: "由布院旅館或湯之坪街道周邊" },
-        accommodation: "由布院（一晚；約 16:15 抵達）<br><strong>湯布院燈之宿 Yufuin Lamp no Yado（Agoda）</strong>・<a href='https://www.google.com/maps/search/?api=1&query=Yufuin+Lamp+no+Yado' target='_blank' rel='noopener'>Google Maps 導航 📍</a>", parkingSpots: [],
+        accommodation: "由布院（一晚；約 14:30 抵達）<br><strong>湯布院燈之宿 Yufuin Lamp no Yado（Agoda）</strong>・<a href='https://www.google.com/maps/search/?api=1&query=Yufuin+Lamp+no+Yado' target='_blank' rel='noopener'>Google Maps 導航 📍</a>", parkingSpots: [],
         timeline: [
             {
                 time: "06:15", title: "飯店大廳集合 ➤ 走到上車點", type: "transport",
@@ -96,7 +96,7 @@ const activeItineraryData = {
                     "<strong>早餐請前一晚（1/29）先在便利商店買好</strong>：飯店早餐 06:30 才開始，來不及吃",
                     "<strong>上車點：「新市街」巴士站旁的大馬路</strong>，離飯店約 150 m（<a href='https://www.google.com/maps/search/?api=1&query=32.79797,130.7056' target='_blank' rel='noopener'>上車點地圖 📍</a>）；請司機停在站牌附近，不要停在站牌正前方",
                     "<strong>飯店門口不能上下車</strong>：緊鄰商店街且為單行道，官網請客人不要在門口停車",
-                    "雨天備案：<a href='https://www.google.com/maps/search/?api=1&query=パスート24+辛島公園+熊本市中央区辛島町2-1' target='_blank' rel='noopener'>パスート24 辛島公園停車場 📍</a>，步行約 5 分鐘，24 小時營業，各樓層電梯前可上下車；限高 2.3 m、寬 2.05 m、長 5 m，60 分鐘 ¥200",
+                    "雨天備案：<a href='https://www.google.com/maps/search/?api=1&query=パスート24+辛島公園+熊本市中央区辛島町2-1' target='_blank' rel='noopener'>パスート24 辛島公園停車場 📍</a>，步行約 5 分鐘，24 小時營業，各樓層電梯前可上下車；限高 2.3 m、寬 2.05 m、長 5 m（加長版海獅不能進），60 分鐘 ¥200",
                     "飯店：〒860-0803 熊本市中央区新市街 8-7 TERRACE87，電話 096-327-8480（<a href='https://www.candeohotels.com/ja/kumamoto-shinshigai/access/' target='_blank' rel='noopener'>官網交通說明 🔗</a>）"
                 ],
                 note: "上車點依地圖資料挑選，不是官方指定的上下車處，實際停車位置以包車司機確認為準。"
@@ -109,7 +109,7 @@ const activeItineraryData = {
                 payments: [
                     "<strong>目的地：第 1 御塩井（おしおい）停車場</strong>，划船受理處就在停車場內（<a href='https://www.google.com/maps/search/?api=1&query=32.7016613,131.3003766' target='_blank' rel='noopener'>停車場地圖 📍</a>）；停車費 ¥1,000，不能預約",
                     "導航電話：高千穂峡淡水魚水族館 0982-72-2269（就在停車場旁）；划船受理處 0982-82-2140",
-                    "<strong>車輛限制：寬超過 2 m 或長超過 5 m 的車，不能停收費停車場</strong>；訂車前請先問業者車身尺寸",
+                    "<strong>車輛限制：寬超過 2 m 或長超過 5 m 的車，不能停收費停車場</strong>。我們的車型是海獅（Hiace）：標準版長約 4.7 m 可以停；加長版或 Grand Cabin 約 5.4 m 不能停，請先跟業者確認是哪一款",
                     "大型車的團體要在第 3 大橋停車場下車，步行到划船處約 20 分鐘（約 1 km）",
                     "停車場客滿時的備案：<a href='https://www.google.com/maps/search/?api=1&query=32.7054456,131.2974317' target='_blank' rel='noopener'>第 2 あららぎ停車場 📍</a>，¥1,000，步行約 15 分鐘（約 700 m）",
                     "官方說明：<a href='https://takachiho-kanko.info/boat/detail.php' target='_blank' rel='noopener'>高千穗町觀光協會｜划船與停車場 🔗</a>"
@@ -117,7 +117,7 @@ const activeItineraryData = {
                 note: "1/30 是週六，停車場可能很早就客滿；若停到較遠的停車場，請直接先往受理處移動，遲到不退款。"
             },
             {
-                time: "09:00～10:15", title: "高千穗峽划船 🚣", type: "transport",
+                time: "09:00～09:45", title: "高千穗峽划船 🚣", type: "transport",
                 desc: "在<a href='https://www.google.com/maps/search/?api=1&query=高千穂峡+貸しボート' target='_blank' rel='noopener'>高千穗峽 📍</a>柱狀節理峭壁間划船 30 分鐘，近距離仰望真名井瀑布。受理處在第 1 御塩井停車場內，請提早 15 分鐘報到。",
                 detailTitle: "划船預約資訊（需搶票）", detailIcon: "ri-calendar-check-line",
                 payments: [
@@ -127,32 +127,31 @@ const activeItineraryData = {
                     "每艘限 3 名（含學齡前兒童時最多 4 名），需依人數預訂多艘；<strong>訂 2 艘以上時，每艘要填不同的代表人姓名</strong>，同一人名下無法重複預約；1/30 官方行事曆價格 ¥5,100／艘",
                     "官方說明：<a href='https://takachiho-kanko.info/boat/' target='_blank' rel='noopener'>高千穗町觀光協會｜貸しボート 🔗</a>"
                 ],
-                note: "建議搶 09:00 開始的時段，搶不到再選 09:30；3 艘要訂同一時段。預約後未搭乘或遲到不退款，也不能更改時段；河川暴漲或震度 3 以上地震會停航。當日券於當天早上現場販售、售完為止且不能指定時間。1 月為定期安全檢查月，出發前請再確認 1/30 有營業。"
+                note: "請搶 09:00 開始的時段，3 艘要訂同一時段；若只搶到 09:30，後面會晚 30 分鐘，包車會超過 8 小時、產生超時費（每 1 小時 ¥5,000）。預約後未搭乘或遲到不退款，也不能更改時段；河川暴漲或震度 3 以上地震會停航。當日券於當天早上現場販售、售完為止且不能指定時間。1 月為定期安全檢查月，出發前請再確認 1/30 有營業。"
             },
-            { time: "10:15～11:30", title: "高千穗峽 ➤ 阿蘇・草千里", desc: "預估車程約 1 小時 10～20 分。" },
-            { time: "11:30～12:30", title: "草千里／中岳火口", desc: "草千里散步並視當日火山管制、天候與道路狀況決定是否前往中岳火口。" },
-            { time: "12:30～13:30", title: "阿蘇午餐", desc: "安排赤牛料理或沿途餐廳，避免延誤下午行程。" },
-            { time: "13:30～14:20", title: "草千里 ➤ 大觀峰", desc: "預估車程約 45～55 分。" },
-            { time: "14:20～15:00", title: "大觀峰", desc: "觀景約 40 分鐘；若能見度不佳可縮短，保留冬季山路緩衝。" },
-            { time: "15:00～16:15", title: "大觀峰 ➤ 由布院飯店", desc: "經やまなみハイウェイ前往由布院，預估車程約 1 小時～1 小時 15 分；冬季依路況預留緩衝。" },
-            { time: "16:30～18:00", title: "由布院入住・湯之坪街道散步", desc: "Check-in 後可步行逛湯之坪街道或金鱗湖周邊；店家多在 17:00～17:30 打烊，抵達後逛街時間不多，想逛街請放下行李就出門，或留到隔天早上再逛金鱗湖。" }
+            { time: "09:45～11:00", title: "高千穗峽 ➤ 阿蘇・草千里", desc: "約 55 km，預估車程約 1 小時 15 分。" },
+            { time: "11:00～11:45", title: "阿蘇火山・草千里", desc: "草千里散步、遠眺中岳噴煙；是否能前往中岳火口，視當日火山管制、天候與時間決定。" },
+            { time: "11:45～12:30", title: "阿蘇午餐", desc: "在草千里周邊用餐，可找赤牛料理；只有 45 分鐘，建議先選好餐廳或預約。" },
+            { time: "12:30～14:30", title: "阿蘇 ➤ 由布院飯店", desc: "約 80 km，預估車程約 1 小時 30 分～2 小時；冬季依路況預留緩衝，14:30 前結束 8 小時包車。" },
+            { time: "14:30～18:00", title: "由布院入住・湯之坪街道散步", desc: "先寄放行李或 Check-in，再步行逛湯之坪街道；店家多在 17:00～17:30 打烊，約有 2.5 小時可以慢慢逛。金鱗湖留到隔天早上。" }
         ]
     },
     5: {
-        mode: "charter", title: "別府地獄巡遊 ➤ 福岡", route: "由布院飯店 ➤ 血之池地獄／龍卷地獄 ➤ 鐵輪 ➤ 湯煙展望台 ➤ 海地獄 ➤ 福岡飯店",
-        mileage: "約 8～9 小時包車", time: "純移動約 3 小時 30 分；完整行程約 8～9 小時", toll: "包車費、高速／停車費與景點門票",
+        mode: "charter", title: "金鱗湖・別府地獄巡遊 ➤ 福岡", route: "由布院飯店 ➤ 金鱗湖 ➤ 血之池地獄／龍卷地獄 ➤ 鐵輪 ➤ 湯煙展望台 ➤ 海地獄 ➤ 福岡飯店",
+        mileage: "海獅（Hiace）包車 10 小時（08:00～18:00）", time: "純移動約 3 小時 30 分；全程 10 小時", toll: "包車費（超時每 1 小時 ¥5,000）、高速／停車費與三個地獄門票成人共 ¥1,500",
         image: "images/day5-beppu-hells.png", imageAlt: "血之池地獄與別府湯煙景觀",
-        tip: "血之池地獄、龍卷地獄與海地獄皆以 17:00 前入場完成為原則。午餐安排鐵輪地獄蒸，湯煙展望台作短暫停靠；建議 15:00 前離開別府，為前往福岡的高速路段預留冬季與週末車流緩衝。",
+        tip: "血之池地獄、龍卷地獄與海地獄皆以 17:00 前入場完成為原則。午餐安排鐵輪地獄蒸，湯煙展望台作短暫停靠；建議 15:00 前離開別府，為前往福岡的高速路段預留冬季與週末車流緩衝。包車 10 小時到 18:00 為止，<strong>超時每 1 小時加收 ¥5,000，累計計算</strong>；車輛已配雪胎。",
         meals: { breakfast: "由布院飯店", lunch: "鐵輪地獄蒸料理", dinner: "福岡市區" },
         accommodation: "福岡博多（第一晚，連住四晚）<br><strong>HOTEL FORZA HAKATAEKI CHIKUSHI-GUCHI（Agoda）</strong>・<a href='https://maps.app.goo.gl/MjMntMRrrZUNfpyEA' target='_blank' rel='noopener'>Google Maps 導航 📍</a>", parkingSpots: [],
         timeline: [
-            { time: "09:00～10:00", title: "由布院飯店 ➤ 血之池地獄", desc: "預估車程約 45～60 分鐘，冬季依道路狀況增加緩衝。" },
-            { time: "10:00～11:15", title: "血之池地獄／龍卷地獄", funpass: "精選：別府地獄七大溫泉巡禮（與 teamLab 二選一）", desc: "兩處相鄰，合計停留約 75 分鐘。" },
+            { time: "08:00～09:00", title: "由布院・金鱗湖", desc: "08:00 帶行李上車，先到<a href='https://www.google.com/maps/search/?api=1&query=金鱗湖' target='_blank' rel='noopener'>金鱗湖 📍</a>沿湖散步；冬天早晨天冷時有機會看到湖面晨霧。請先向旅館確認早餐時間來得及。" },
+            { time: "09:00～10:00", title: "金鱗湖 ➤ 血之池地獄", desc: "預估車程約 45～60 分鐘，冬季依道路狀況增加緩衝。" },
+            { time: "10:00～11:15", title: "血之池地獄／龍卷地獄", desc: "兩處相鄰，合計停留約 75 分鐘。現場買單點票，每個地獄成人 ¥500、國中小學生 ¥250。龍卷地獄約每 30～40 分鐘噴發一次，抵達後先看下次噴發時間，再決定先逛哪一邊。" },
             { time: "11:15～11:35", title: "前往鐵輪", desc: "移動至鐵輪溫泉區，預留停車與步行時間。" },
             { time: "11:35～13:00", title: "鐵輪地獄蒸午餐", desc: "以溫泉蒸氣料理肉類、海鮮與蔬菜；週末可能候位，應提早抵達。" },
             { time: "13:00～13:30", title: "湯煙展望台", desc: "短暫俯瞰鐵輪溫泉區與湯煙景觀。" },
-            { time: "13:45～14:45", title: "海地獄", funpass: "精選：別府地獄七大溫泉巡禮（與 teamLab 二選一）", desc: "參觀代表性的鈷藍色地獄、足湯與商店，控制在一小時內。" },
-            { time: "15:00～17:30", title: "別府 ➤ 福岡飯店", desc: "搭乘包車經高速公路前往福岡，預估約 2～2.5 小時；週末與冬季路況需保留緩衝。" }
+            { time: "13:45～14:45", title: "海地獄", desc: "參觀代表性的鈷藍色地獄、足湯與商店，控制在一小時內。單點票成人 ¥500、國中小學生 ¥250。" },
+            { time: "15:00～17:30", title: "別府 ➤ 福岡飯店", desc: "搭乘包車經高速公路前往福岡，預估約 2～2.5 小時；週末與冬季路況需保留緩衝，18:00 前結束 10 小時包車。" }
         ]
     },
     6: {
@@ -168,7 +167,7 @@ const activeItineraryData = {
             { time: "11:15～12:15", title: "大濠公園", desc: "從東側進入沿湖散步，冬季可看水鳥與湖景；湖畔星巴克可稍作休息。往北側出口方向走。" },
             { time: "12:15～13:30", title: "唐人町商店街午餐", desc: "由大濠公園北側步行約 10 分鐘，商店街與周邊有定食、拉麵與咖啡店。" },
             { time: "13:30～14:00", title: "唐人町 ➤ BOSS E・ZO FUKUOKA", desc: "步行約 15～20 分鐘（位於みずほ PayPay 巨蛋旁）；不想走可搭計程車約 5 分鐘。" },
-            { time: "14:00～16:30", title: "BOSS E・ZO FUKUOKA・teamLab Forest", funpass: "精選：teamLab 森林美術館（與別府地獄巡禮二選一）", desc: "5F <strong>teamLab Forest</strong> 互動數位藝術約 1 小時（九州 FunPASS 精選可用）；頂樓「絶景 3 兄弟」高空滑梯與攀爬設施另購票、自由選擇。營業時間與票價以官網為準。" },
+            { time: "14:00～16:30", title: "BOSS E・ZO FUKUOKA・teamLab Forest", funpass: "精選：teamLab 森林美術館", desc: "5F <strong>teamLab Forest</strong> 互動數位藝術約 1 小時，用九州 FunPASS 精選額度，入口掃 App 的 QR Code 入場；頂樓「絶景 3 兄弟」高空滑梯與攀爬設施另購票、自由選擇。營業時間與票價以官網為準。" },
             { time: "16:30～16:45", title: "步行至福岡塔", desc: "沿海濱步行約 10～15 分鐘。" },
             { time: "16:45～18:15", title: "福岡塔夕陽與夜景", funpass: "必遊：福岡塔", desc: "上 123 m 展望台，一次看白天、夕陽（2 月初約 17:45 日落）與夜景（九州 FunPASS 必遊可用）。旁邊的百道濱海灘可順道拍照。" },
             { time: "18:15～18:30", title: "福岡塔 ➤ MARK IS 福岡ももち", desc: "步行約 15 分鐘（位於 PayPay 巨蛋南側）。" },
@@ -254,11 +253,11 @@ const dailyMapStops = {
         { name: "Candeo Hotels 熊本新市街", lat: 32.7986, lng: 130.7062 },
         { name: "高千穗峽", lat: 32.7016, lng: 131.3006 },
         { name: "草千里ヶ濱", lat: 32.8815, lng: 131.0535 },
-        { name: "大觀峰", lat: 32.9957, lng: 131.0671 },
         { name: "湯布院燈之宿（由布院）", lat: 33.2661, lng: 131.3632 }
     ],
     5: [
         { name: "湯布院燈之宿（由布院）", lat: 33.2661, lng: 131.3632 },
+        { name: "金鱗湖", lat: 33.2668, lng: 131.3692 },
         { name: "血之池／龍卷地獄", lat: 33.3271, lng: 131.4787 },
         { name: "鐵輪地獄蒸", lat: 33.3160, lng: 131.4768 },
         { name: "湯煙展望台", lat: 33.3157, lng: 131.4853 },
