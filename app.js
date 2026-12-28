@@ -77,7 +77,7 @@ const activeItineraryData = {
             { time: "上午", title: "熊本熊廣場", desc: "先確認熊本熊當日活動時刻，預留排隊時間。" },
             { time: "中午", title: "水前寺成趣園", desc: "搭市電前往，安排庭園散步與午餐。" },
             { time: "下午", title: "上通・下通商店街", desc: "購物、咖啡與自由活動。" },
-            { time: "晚上", title: "熊本第二晚", desc: "回市中心用餐，並為隔日包車行程整理行李。" }
+            { time: "晚上", title: "熊本第二晚", desc: "回市中心用餐，並為隔日包車行程整理行李。<strong>回飯店前先在便利商店買好隔天早餐</strong>，隔天 06:15 就要集合，來不及吃飯店早餐。" }
         ]
     },
     4: {
@@ -85,12 +85,39 @@ const activeItineraryData = {
         mileage: "約 9～10 小時包車", time: "純移動約 5 小時；完整行程約 9～10 小時", toll: "包車費、高速／停車費與划船費依報價",
         image: "images/day4.png", imageAlt: "阿蘇草千里與火山景觀",
         tip: "高千穗峽划船需在 <strong>2027/1/16（六）09:00 日本時間（台灣 08:00）</strong>準時上網搶訂：<a href='https://eipro.jp/takachiho1/eventCalendars/index' target='_blank' rel='noopener'>高千穗峽划船預約網站 🔗</a>。包車需事先確認約 9～10 小時服務、清晨山路及雪胎；06:30 出發時天色未亮。大觀峰之後直接經やまなみハイウェイ前往由布院，傍晚前即可入住；若積雪、結冰或道路管制，可縮短大觀峰停留。",
-        meals: { breakfast: "熊本飯店提早用餐或便利商店外帶", lunch: "阿蘇赤牛料理", dinner: "由布院旅館或湯之坪街道周邊" },
-        accommodation: "由布院（一晚；約 15:45 抵達）<br><strong>湯布院燈之宿 Yufuin Lamp no Yado（Agoda）</strong>・<a href='https://www.google.com/maps/search/?api=1&query=Yufuin+Lamp+no+Yado' target='_blank' rel='noopener'>Google Maps 導航 📍</a>", parkingSpots: [],
+        meals: { breakfast: "前一晚（1/29）先在便利商店買好，車上吃（飯店早餐 06:30 才開始）", lunch: "阿蘇赤牛料理", dinner: "由布院旅館或湯之坪街道周邊" },
+        accommodation: "由布院（一晚；約 16:15 抵達）<br><strong>湯布院燈之宿 Yufuin Lamp no Yado（Agoda）</strong>・<a href='https://www.google.com/maps/search/?api=1&query=Yufuin+Lamp+no+Yado' target='_blank' rel='noopener'>Google Maps 導航 📍</a>", parkingSpots: [],
         timeline: [
-            { time: "06:30～08:30", title: "熊本飯店 ➤ 高千穗峽", desc: "預估車程約 2 小時；冬季清晨山路天色暗且可能結冰，請包車司機預留緩衝。" },
             {
-                time: "08:30～09:45", title: "高千穗峽划船 🚣", type: "transport",
+                time: "06:15", title: "飯店大廳集合 ➤ 走到上車點", type: "transport",
+                desc: "帶著行李與前一晚買好的早餐在 12 樓大廳集合，步行約 2 分鐘到上車點，06:30 準時上車。",
+                detailTitle: "包車上車地點（待司機確認）", detailIcon: "ri-map-pin-user-line",
+                payments: [
+                    "<strong>早餐請前一晚（1/29）先在便利商店買好</strong>：飯店早餐 06:30 才開始，來不及吃",
+                    "<strong>上車點：「新市街」巴士站旁的大馬路</strong>，離飯店約 150 m（<a href='https://www.google.com/maps/search/?api=1&query=32.79797,130.7056' target='_blank' rel='noopener'>上車點地圖 📍</a>）；請司機停在站牌附近，不要停在站牌正前方",
+                    "<strong>飯店門口不能上下車</strong>：緊鄰商店街且為單行道，官網請客人不要在門口停車",
+                    "雨天備案：<a href='https://www.google.com/maps/search/?api=1&query=パスート24+辛島公園+熊本市中央区辛島町2-1' target='_blank' rel='noopener'>パスート24 辛島公園停車場 📍</a>，步行約 5 分鐘，24 小時營業，各樓層電梯前可上下車；限高 2.3 m、寬 2.05 m、長 5 m，60 分鐘 ¥200",
+                    "飯店：〒860-0803 熊本市中央区新市街 8-7 TERRACE87，電話 096-327-8480（<a href='https://www.candeohotels.com/ja/kumamoto-shinshigai/access/' target='_blank' rel='noopener'>官網交通說明 🔗</a>）"
+                ],
+                note: "上車點依地圖資料挑選，不是官方指定的上下車處，實際停車位置以包車司機確認為準。"
+            },
+            { time: "06:30～08:30", title: "熊本 ➤ 高千穗峽第 1 御塩井停車場", desc: "約 75 km，預估車程約 2 小時；冬季清晨山路天色暗且可能結冰，請包車司機預留緩衝。早餐在車上吃。" },
+            {
+                time: "08:30～09:00", title: "抵達高千穗峽・划船報到", type: "transport",
+                desc: "停車後先到受理處報到，時間充裕可在峽谷步道拍照；這 30 分鐘也是清晨山路的緩衝。",
+                detailTitle: "停車地點與車輛限制", detailIcon: "ri-parking-box-line",
+                payments: [
+                    "<strong>目的地：第 1 御塩井（おしおい）停車場</strong>，划船受理處就在停車場內（<a href='https://www.google.com/maps/search/?api=1&query=32.7016613,131.3003766' target='_blank' rel='noopener'>停車場地圖 📍</a>）；停車費 ¥1,000，不能預約",
+                    "導航電話：高千穂峡淡水魚水族館 0982-72-2269（就在停車場旁）；划船受理處 0982-82-2140",
+                    "<strong>車輛限制：寬超過 2 m 或長超過 5 m 的車，不能停收費停車場</strong>；訂車前請先問業者車身尺寸",
+                    "大型車的團體要在第 3 大橋停車場下車，步行到划船處約 20 分鐘（約 1 km）",
+                    "停車場客滿時的備案：<a href='https://www.google.com/maps/search/?api=1&query=32.7054456,131.2974317' target='_blank' rel='noopener'>第 2 あららぎ停車場 📍</a>，¥1,000，步行約 15 分鐘（約 700 m）",
+                    "官方說明：<a href='https://takachiho-kanko.info/boat/detail.php' target='_blank' rel='noopener'>高千穗町觀光協會｜划船與停車場 🔗</a>"
+                ],
+                note: "1/30 是週六，停車場可能很早就客滿；若停到較遠的停車場，請直接先往受理處移動，遲到不退款。"
+            },
+            {
+                time: "09:00～10:15", title: "高千穗峽划船 🚣", type: "transport",
                 desc: "在<a href='https://www.google.com/maps/search/?api=1&query=高千穂峡+貸しボート' target='_blank' rel='noopener'>高千穗峽 📍</a>柱狀節理峭壁間划船 30 分鐘，近距離仰望真名井瀑布。受理處在第 1 御塩井停車場內，請提早 15 分鐘報到。",
                 detailTitle: "划船預約資訊（需搶票）", detailIcon: "ri-calendar-check-line",
                 payments: [
@@ -100,15 +127,15 @@ const activeItineraryData = {
                     "每艘限 3 名（含學齡前兒童時最多 4 名），需依人數預訂多艘；<strong>訂 2 艘以上時，每艘要填不同的代表人姓名</strong>，同一人名下無法重複預約；1/30 官方行事曆價格 ¥5,100／艘",
                     "官方說明：<a href='https://takachiho-kanko.info/boat/' target='_blank' rel='noopener'>高千穗町觀光協會｜貸しボート 🔗</a>"
                 ],
-                note: "建議搶 08:30～09:00 的時段。預約後未搭乘或遲到不退款，也不能更改時段；河川暴漲或震度 3 以上地震會停航。當日券於當天早上現場販售、售完為止且不能指定時間。1 月為定期安全檢查月，出發前請再確認 1/30 有營業。"
+                note: "建議搶 09:00 開始的時段，搶不到再選 09:30；3 艘要訂同一時段。預約後未搭乘或遲到不退款，也不能更改時段；河川暴漲或震度 3 以上地震會停航。當日券於當天早上現場販售、售完為止且不能指定時間。1 月為定期安全檢查月，出發前請再確認 1/30 有營業。"
             },
-            { time: "09:45～11:00", title: "高千穗峽 ➤ 阿蘇・草千里", desc: "預估車程約 1 小時 10～20 分。" },
-            { time: "11:00～12:00", title: "草千里／中岳火口", desc: "草千里散步並視當日火山管制、天候與道路狀況決定是否前往中岳火口。" },
-            { time: "12:00～13:00", title: "阿蘇午餐", desc: "安排赤牛料理或沿途餐廳，避免延誤下午行程。" },
-            { time: "13:00～13:50", title: "草千里 ➤ 大觀峰", desc: "預估車程約 45～55 分。" },
-            { time: "13:50～14:30", title: "大觀峰", desc: "觀景約 40 分鐘；若能見度不佳可縮短，保留冬季山路緩衝。" },
-            { time: "14:30～15:45", title: "大觀峰 ➤ 由布院飯店", desc: "經やまなみハイウェイ前往由布院，預估車程約 1 小時～1 小時 15 分；冬季依路況預留緩衝。" },
-            { time: "16:00～18:00", title: "由布院入住・湯之坪街道散步", desc: "Check-in 後可步行逛湯之坪街道或金鱗湖周邊；店家多在 17:00～17:30 打烊，想逛街可先放行李就出門。" }
+            { time: "10:15～11:30", title: "高千穗峽 ➤ 阿蘇・草千里", desc: "預估車程約 1 小時 10～20 分。" },
+            { time: "11:30～12:30", title: "草千里／中岳火口", desc: "草千里散步並視當日火山管制、天候與道路狀況決定是否前往中岳火口。" },
+            { time: "12:30～13:30", title: "阿蘇午餐", desc: "安排赤牛料理或沿途餐廳，避免延誤下午行程。" },
+            { time: "13:30～14:20", title: "草千里 ➤ 大觀峰", desc: "預估車程約 45～55 分。" },
+            { time: "14:20～15:00", title: "大觀峰", desc: "觀景約 40 分鐘；若能見度不佳可縮短，保留冬季山路緩衝。" },
+            { time: "15:00～16:15", title: "大觀峰 ➤ 由布院飯店", desc: "經やまなみハイウェイ前往由布院，預估車程約 1 小時～1 小時 15 分；冬季依路況預留緩衝。" },
+            { time: "16:30～18:00", title: "由布院入住・湯之坪街道散步", desc: "Check-in 後可步行逛湯之坪街道或金鱗湖周邊；店家多在 17:00～17:30 打烊，抵達後逛街時間不多，想逛街請放下行李就出門，或留到隔天早上再逛金鱗湖。" }
         ]
     },
     5: {
@@ -215,16 +242,16 @@ const dailyMapStops = {
         { name: "博多站", lat: 33.5900, lng: 130.4199 },
         { name: "熊本站", lat: 32.7903, lng: 130.6890, via: "hakata_kumamoto" },
         { name: "熊本城", lat: 32.8069, lng: 130.7049 },
-        { name: "Candeo Hotels 熊本新市街", lat: 32.8027, lng: 130.7068 }
+        { name: "Candeo Hotels 熊本新市街", lat: 32.7986, lng: 130.7062 }
     ],
     3: [
-        { name: "Candeo Hotels 熊本新市街", lat: 32.8027, lng: 130.7068 },
+        { name: "Candeo Hotels 熊本新市街", lat: 32.7986, lng: 130.7062 },
         { name: "熊本熊廣場", lat: 32.8019, lng: 130.7124 },
         { name: "水前寺成趣園", lat: 32.7907, lng: 130.7349 },
         { name: "上通・下通", lat: 32.8040, lng: 130.7100 }
     ],
     4: [
-        { name: "Candeo Hotels 熊本新市街", lat: 32.8027, lng: 130.7068 },
+        { name: "Candeo Hotels 熊本新市街", lat: 32.7986, lng: 130.7062 },
         { name: "高千穗峽", lat: 32.7016, lng: 131.3006 },
         { name: "草千里ヶ濱", lat: 32.8815, lng: 131.0535 },
         { name: "大觀峰", lat: 32.9957, lng: 131.0671 },
